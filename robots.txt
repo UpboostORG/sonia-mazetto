@@ -3,7 +3,9 @@
 User-agent: *
 Allow: /
 Disallow: /paletas.html
+Disallow: /paletas
 Disallow: /curso.html
+Disallow: /curso
 
 # --- Robôs de IA: leitura liberada ---
 User-agent: GPTBot

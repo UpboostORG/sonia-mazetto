@@ -52,13 +52,13 @@ a confirmação do pagamento.
 ## Páginas do site
 
 - [Início](https://soniamazetto.com.br/): visão geral, serviços, empresas atendidas e formas de contato.
-- [Sobre](https://soniamazetto.com.br/sobre.html): trajetória, linha do tempo, formações e liderança associativa.
-- [Curso Comunicação de Alto Impacto](https://soniamazetto.com.br/oratoria.html): programa do curso, público, preços, garantia e perguntas frequentes.
-- [Coral Mato Grosso](https://soniamazetto.com.br/coral-mato-grosso.html): história do coral, missão cultural, documentário, discografia e faixas.
-- [Coral Corporativo](https://soniamazetto.com.br/coral.html): coral nas empresas, benefícios e relação com a NR-1.
-- [Palestras](https://soniamazetto.com.br/palestras.html): temas, formatos e registros de palco.
-- [Artigos](https://soniamazetto.com.br/artigos.html): artigos de opinião publicados na imprensa e no LinkedIn.
-- [Contato](https://soniamazetto.com.br/contato.html): formulário, WhatsApp e redes sociais.
+- [Sobre](https://soniamazetto.com.br/sobre): trajetória, linha do tempo, formações e liderança associativa.
+- [Curso Comunicação de Alto Impacto](https://soniamazetto.com.br/oratoria): programa do curso, público, preços, garantia e perguntas frequentes.
+- [Coral Mato Grosso](https://soniamazetto.com.br/coral-mato-grosso): história do coral, missão cultural, documentário, discografia e faixas.
+- [Coral Corporativo](https://soniamazetto.com.br/coral): coral nas empresas, benefícios e relação com a NR-1.
+- [Palestras](https://soniamazetto.com.br/palestras): temas, formatos e registros de palco.
+- [Artigos](https://soniamazetto.com.br/artigos): artigos de opinião publicados na imprensa e no LinkedIn.
+- [Contato](https://soniamazetto.com.br/contato): formulário, WhatsApp e redes sociais.
 
 ## Contato e localização
 
